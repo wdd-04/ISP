@@ -2,8 +2,6 @@
 
 基于 **Efinix Ti60F225** FPGA 的 MIPI 摄像头采集 + ISP 图像处理 + HDMI 显示项目，默认支持 **AD2020 传感器（1280×960）30FPS** 输出。
 
-> 仓库：`https://github.com/wdd-04/our_Ti60F225_AD2020_HDMI_Display_30FPS.git`
-
 ## 功能链路
 
 ```
