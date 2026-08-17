@@ -1,0 +1,57 @@
+{
+    "args": [
+        "-o",
+        "divider",
+        "--base_path",
+        "F:\\FPGA\\Elites\\new-Ti60F225_AD2020_HDMI_Display_30FPS\\ip",
+        "--vlnv",
+        {
+            "vendor": "efinixinc.com",
+            "library": "arithmetic",
+            "name": "efx_divider",
+            "version": "5.3"
+        }
+    ],
+    "conf": {
+        "NREPRESENTATION": "\"UNSIGNED\"",
+        "WIDTHN": "48",
+        "WIDTHD": "32",
+        "DREPRESENTATION": "\"UNSIGNED\"",
+        "PIPELINE": "1'b1",
+        "LATENCY": "8"
+    },
+    "output": {
+        "external_source_source": [
+            "divider\\divider_tmpl.vhd",
+            "divider\\divider_define.vh",
+            "divider\\divider_tmpl.v",
+            "divider\\divider.v"
+        ],
+        "external_example_example": [
+            "divider\\T20F256_devkit\\divider.peri.xml",
+            "divider\\T20F256_devkit\\divider.xml",
+            "divider\\T20F256_devkit\\demo_divider.v",
+            "divider\\T20F256_devkit\\example_divider_T20.sdc",
+            "divider\\T20F256_devkit\\divider.v",
+            "divider\\T20F256_devkit\\divider_define.vh"
+        ],
+        "external_example_2": [
+            "divider\\Ti60F225_devkit\\divider.peri.xml",
+            "divider\\Ti60F225_devkit\\divider.xml",
+            "divider\\Ti60F225_devkit\\demo_divider.v",
+            "divider\\Ti60F225_devkit\\example_divider_Ti60.sdc",
+            "divider\\Ti60F225_devkit\\divider.v",
+            "divider\\Ti60F225_devkit\\divider_define.vh"
+        ],
+        "external_testbench_testbench": [
+            "divider\\Testbench\\tb_divider.v",
+            "divider\\Testbench\\demo_divider.v",
+            "divider\\Testbench\\modelsim.do",
+            "divider\\Testbench\\divider.v",
+            "divider\\Testbench\\divider_define.vh"
+        ]
+    },
+    "ooc_synthesis": {},
+    "sw_version": "2025.1.110.4.9",
+    "generated_date": "2025-10-13T08:05:36.363599+00:00"
+}

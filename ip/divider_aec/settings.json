@@ -1,0 +1,57 @@
+{
+    "args": [
+        "-o",
+        "divider_aec",
+        "--base_path",
+        "F:\\FPGA\\Elites\\Ti60F225_A2020_HDMI_Display_30FPS\\Ti60F225_AD2020_HDMI_Display_30FPS\\ip",
+        "--vlnv",
+        {
+            "vendor": "efinixinc.com",
+            "library": "arithmetic",
+            "name": "efx_divider",
+            "version": "5.3"
+        }
+    ],
+    "conf": {
+        "NREPRESENTATION": "\"UNSIGNED\"",
+        "WIDTHN": "40",
+        "WIDTHD": "32",
+        "DREPRESENTATION": "\"UNSIGNED\"",
+        "PIPELINE": "1'b1",
+        "LATENCY": "8"
+    },
+    "output": {
+        "external_source_source": [
+            "divider_aec\\divider_aec_tmpl.vhd",
+            "divider_aec\\divider_aec.v",
+            "divider_aec\\divider_aec_tmpl.v",
+            "divider_aec\\divider_aec_define.vh"
+        ],
+        "external_example_example": [
+            "divider_aec\\T20F256_devkit\\demo_divider.v",
+            "divider_aec\\T20F256_devkit\\example_divider_T20.sdc",
+            "divider_aec\\T20F256_devkit\\divider_aec.v",
+            "divider_aec\\T20F256_devkit\\divider_aec_define.vh",
+            "divider_aec\\T20F256_devkit\\divider.peri.xml",
+            "divider_aec\\T20F256_devkit\\divider.xml"
+        ],
+        "external_example_2": [
+            "divider_aec\\Ti60F225_devkit\\demo_divider.v",
+            "divider_aec\\Ti60F225_devkit\\example_divider_Ti60.sdc",
+            "divider_aec\\Ti60F225_devkit\\divider_aec.v",
+            "divider_aec\\Ti60F225_devkit\\divider_aec_define.vh",
+            "divider_aec\\Ti60F225_devkit\\divider.peri.xml",
+            "divider_aec\\Ti60F225_devkit\\divider.xml"
+        ],
+        "external_testbench_testbench": [
+            "divider_aec\\Testbench\\tb_divider.v",
+            "divider_aec\\Testbench\\demo_divider.v",
+            "divider_aec\\Testbench\\modelsim.do",
+            "divider_aec\\Testbench\\divider_aec.v",
+            "divider_aec\\Testbench\\divider_aec_define.vh"
+        ]
+    },
+    "ooc_synthesis": {},
+    "sw_version": "2025.1.110.4.9",
+    "generated_date": "2025-09-22T09:04:54.820728+00:00"
+}
